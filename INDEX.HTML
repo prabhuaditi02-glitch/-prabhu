@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d16">
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#about" aria-label="Back to top">AP<span>.</span></a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#hobbies">Hobbies</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="about">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Open to learning and building</p>
+        <p class="branch-badge" id="branch"></p>
+        <h1>Hi, I'm <span class="accent-text" id="name"></span><span class="accent-text">.</span></h1>
+        <p class="hero-bio" id="bio"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">See my projects <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#hobbies">Explore my hobbies</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-ring ring-one"></div>
+        <div class="art-ring ring-two"></div>
+        <div class="art-orbit"><span></span></div>
+        <div class="art-center">&lt;/&gt;</div>
+        <div class="art-label">curiosity<br>in progress</div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">What I'm learning</p>
+        <h2>Skills &amp; <span class="accent-text">tools</span></h2>
+        <p>A growing toolkit for turning ideas into useful things.</p>
+      </div>
+      <div class="skills-list" id="skills-list"></div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">A few things I've made</p>
+        <h2>Selected <span class="accent-text">projects</span></h2>
+        <p>Small experiments, useful ideas, and room to keep improving.</p>
+      </div>
+      <div class="projects-grid" id="projects-list"></div>
+    </section>
+
+    <section class="section container" id="hobbies">
+      <div class="section-heading">
+        <p class="eyebrow">Outside the code editor</p>
+        <h2>Hobbies &amp; <span class="accent-text">interests</span></h2>
+        <p>Things I enjoy exploring, practicing, and learning about.</p>
+      </div>
+      <div class="hobbies-grid" id="hobbies-list"></div>
+
+      <form class="add-hobby-form" id="hobby-form">
+        <label for="hobby-input">Add an interest</label>
+        <div class="add-hobby-controls">
+          <input id="hobby-input" type="text" placeholder="Try: 🎸 Guitar" maxlength="50">
+          <button class="button button-primary" type="submit">+ Add Hobby</button>
+        </div>
+        <p class="form-note">Type an emoji and hobby name, then add it to the list.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Made with curiosity by <span id="footer-name"></span>.</p>
+      <div class="social-links">
+        <a id="github-link" href="#" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a id="linkedin-link" href="#" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
